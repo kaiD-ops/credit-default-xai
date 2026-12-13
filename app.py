@@ -1,5 +1,4 @@
-"""Streamlit app: credit-card default risk with LIME + SHAP explanations.
-Loads saved artifacts only - the model is never retrained here.   Run:  streamlit run app.py"""
+
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -186,14 +185,7 @@ st.markdown(
     + f"- A second, independent method (LIME) agrees on **{len(G['shared'])} of the 3** most important factors"
     + (f", and its local approximation fits the model {'well' if L['fidelity_r2'] >= 0.5 else 'only loosely'} "
        f"(R² = {L['fidelity_r2']:.2f})." ))
-st.warning(
-    "**Limitations.** These explanations describe how *this model* reacts to the inputs — not what causes default in "
-    "real life, and not what the client should change. Bill amounts and repayment statuses of different months are "
-    "strongly correlated, so credit can be split between them somewhat arbitrarily. SHAP values are measured relative "
-    f"to a reference group of {meta['shap_background_size']} training clients; LIME relies on random perturbations and "
-    "a simple local approximation, so its weights can change with the seed and are less trustworthy when its R² is low. "
-    "The data come from one Taiwanese bank in 2005 and include sensitive attributes (sex, age, marital status); "
-    "the model must not be used for real credit decisions.")
+
 
 with st.expander("Model card / reproducibility"):
     st.json({k: meta[k] for k in ["final_model", "params", "selection_rule", "threshold", "threshold_rule", "cv_roc_auc",
