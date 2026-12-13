@@ -1,0 +1,149 @@
+{
+  "raw_rows": 30000,
+  "raw_missing_values": 0,
+  "raw_duplicate_rows_excl_ID": 35,
+  "raw_EDUCATION_undocumented_0_5_6": 345,
+  "raw_MARRIAGE_undocumented_0": 54,
+  "raw_negative_bill_amounts": 1930,
+  "n_train": 23972,
+  "n_test": 5993,
+  "n_features": 23,
+  "default_rate_train": 0.2213,
+  "default_rate_test": 0.2213,
+  "default_rate_by_PAY_1": {
+    "-2": 0.132,
+    "-1": 0.17,
+    "0": 0.126,
+    "1": 0.342,
+    "2": 0.693,
+    "3": 0.772,
+    "4": 0.694,
+    "5": 0.45,
+    "6": 0.5,
+    "7": 0.75,
+    "8": 0.467
+  },
+  "default_rate_by_SEX": {
+    "1": 0.241,
+    "2": 0.208
+  },
+  "default_rate_by_EDUCATION": {
+    "1": 0.196,
+    "2": 0.236,
+    "3": 0.249,
+    "4": 0.074
+  },
+  "default_rate_by_MARRIAGE": {
+    "1": 0.233,
+    "2": 0.211,
+    "3": 0.237
+  },
+  "feature_ranges_train": {
+    "LIMIT_BAL": [
+      10000,
+      1000000
+    ],
+    "SEX": [
+      1,
+      2
+    ],
+    "EDUCATION": [
+      1,
+      4
+    ],
+    "MARRIAGE": [
+      1,
+      3
+    ],
+    "AGE": [
+      21,
+      75
+    ],
+    "PAY_1": [
+      -2,
+      8
+    ],
+    "PAY_2": [
+      -2,
+      7
+    ],
+    "PAY_3": [
+      -2,
+      8
+    ],
+    "PAY_4": [
+      -2,
+      8
+    ],
+    "PAY_5": [
+      -2,
+      8
+    ],
+    "PAY_6": [
+      -2,
+      8
+    ],
+    "BILL_AMT1": [
+      -165580,
+      964511
+    ],
+    "BILL_AMT2": [
+      -69777,
+      983931
+    ],
+    "BILL_AMT3": [
+      -157264,
+      1664089
+    ],
+    "BILL_AMT4": [
+      -81334,
+      891586
+    ],
+    "BILL_AMT5": [
+      -61372,
+      927171
+    ],
+    "BILL_AMT6": [
+      -339603,
+      961664
+    ],
+    "PAY_AMT1": [
+      0,
+      873552
+    ],
+    "PAY_AMT2": [
+      0,
+      1684259
+    ],
+    "PAY_AMT3": [
+      0,
+      896040
+    ],
+    "PAY_AMT4": [
+      0,
+      621000
+    ],
+    "PAY_AMT5": [
+      0,
+      417990
+    ],
+    "PAY_AMT6": [
+      0,
+      528666
+    ]
+  },
+  "top_corr_with_target": {
+    "PAY_1": 0.325,
+    "PAY_2": 0.264,
+    "PAY_3": 0.233,
+    "PAY_4": 0.214,
+    "PAY_5": 0.201,
+    "PAY_6": 0.183,
+    "LIMIT_BAL": -0.156,
+    "PAY_AMT1": -0.074,
+    "PAY_AMT4": -0.062,
+    "PAY_AMT2": -0.056
+  },
+  "mean_pairwise_corr_BILL_AMT": 0.888,
+  "mean_pairwise_corr_PAY_status": 0.655
+}

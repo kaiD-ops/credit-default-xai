@@ -1,0 +1,220 @@
+{
+  "row": {
+    "test_index": 7664.0,
+    "y_true": 0.0,
+    "p_model": 0.041077665984630585,
+    "lime_surrogate_pred": 0.07840703743785582,
+    "lime_fidelity_r2": 0.2014585241319291,
+    "lime_abs_gap": 0.037329371453225235,
+    "shap_base": 0.23256496631540358,
+    "shap_reconstructed": 0.041077665984630585,
+    "shap_abs_error": 0.0,
+    "topk_agreement": 1.0,
+    "n_shared_top3": 3.0,
+    "directional_agreement": 1.0,
+    "rank_spearman_abs": 0.47035573122529645,
+    "shap_top3": "PAY_1|LIMIT_BAL|PAY_AMT2",
+    "lime_top3": "PAY_1|LIMIT_BAL|PAY_AMT2",
+    "shared_top3": "PAY_1|LIMIT_BAL|PAY_AMT2"
+  },
+  "input": {
+    "LIMIT_BAL": 310000.0,
+    "SEX": 2.0,
+    "EDUCATION": 2.0,
+    "MARRIAGE": 1.0,
+    "AGE": 28.0,
+    "PAY_1": 0.0,
+    "PAY_2": 0.0,
+    "PAY_3": 0.0,
+    "PAY_4": 0.0,
+    "PAY_5": 0.0,
+    "PAY_6": 0.0,
+    "BILL_AMT1": 106540.0,
+    "BILL_AMT2": 110211.0,
+    "BILL_AMT3": 208505.0,
+    "BILL_AMT4": 150380.0,
+    "BILL_AMT5": 38551.0,
+    "BILL_AMT6": 42901.0,
+    "PAY_AMT1": 5000.0,
+    "PAY_AMT2": 100000.0,
+    "PAY_AMT3": 7000.0,
+    "PAY_AMT4": 10000.0,
+    "PAY_AMT5": 5000.0,
+    "PAY_AMT6": 5000.0
+  },
+  "table": [
+    {
+      "feature": "LIMIT_BAL",
+      "value": 310000.0,
+      "shap": -0.04248,
+      "lime": -0.05782,
+      "lime_condition": "LIMIT_BAL > 240000.00"
+    },
+    {
+      "feature": "SEX",
+      "value": 2.0,
+      "shap": -0.00415,
+      "lime": -0.00237,
+      "lime_condition": "SEX=2"
+    },
+    {
+      "feature": "EDUCATION",
+      "value": 2.0,
+      "shap": 0.00093,
+      "lime": 0.003,
+      "lime_condition": "EDUCATION=2"
+    },
+    {
+      "feature": "MARRIAGE",
+      "value": 1.0,
+      "shap": 0.00381,
+      "lime": 0.01911,
+      "lime_condition": "MARRIAGE=1"
+    },
+    {
+      "feature": "AGE",
+      "value": 28.0,
+      "shap": -0.0038,
+      "lime": -0.01015,
+      "lime_condition": "AGE <= 28.00"
+    },
+    {
+      "feature": "PAY_1",
+      "value": 0.0,
+      "shap": -0.04866,
+      "lime": -0.08618,
+      "lime_condition": "PAY_1=0"
+    },
+    {
+      "feature": "PAY_2",
+      "value": 0.0,
+      "shap": -0.00867,
+      "lime": -0.01463,
+      "lime_condition": "PAY_2=0"
+    },
+    {
+      "feature": "PAY_3",
+      "value": 0.0,
+      "shap": -0.00543,
+      "lime": -0.01057,
+      "lime_condition": "PAY_3=0"
+    },
+    {
+      "feature": "PAY_4",
+      "value": 0.0,
+      "shap": -0.00378,
+      "lime": -0.00869,
+      "lime_condition": "PAY_4=0"
+    },
+    {
+      "feature": "PAY_5",
+      "value": 0.0,
+      "shap": -0.00467,
+      "lime": -0.00753,
+      "lime_condition": "PAY_5=0"
+    },
+    {
+      "feature": "PAY_6",
+      "value": 0.0,
+      "shap": -0.00531,
+      "lime": -0.00798,
+      "lime_condition": "PAY_6=0"
+    },
+    {
+      "feature": "BILL_AMT1",
+      "value": 106540.0,
+      "shap": -0.01496,
+      "lime": 0.02824,
+      "lime_condition": "BILL_AMT1 > 67724.00"
+    },
+    {
+      "feature": "BILL_AMT2",
+      "value": 110211.0,
+      "shap": 0.00135,
+      "lime": 0.01829,
+      "lime_condition": "BILL_AMT2 > 64284.25"
+    },
+    {
+      "feature": "BILL_AMT3",
+      "value": 208505.0,
+      "shap": 0.00505,
+      "lime": 0.00823,
+      "lime_condition": "BILL_AMT3 > 60360.75"
+    },
+    {
+      "feature": "BILL_AMT4",
+      "value": 150380.0,
+      "shap": 0.01652,
+      "lime": 0.03281,
+      "lime_condition": "BILL_AMT4 > 54715.25"
+    },
+    {
+      "feature": "BILL_AMT5",
+      "value": 38551.0,
+      "shap": -0.0048,
+      "lime": -0.00773,
+      "lime_condition": "18219.50 < BILL_AMT5 <= 50524.00"
+    },
+    {
+      "feature": "BILL_AMT6",
+      "value": 42901.0,
+      "shap": 0.00255,
+      "lime": 0.00171,
+      "lime_condition": "17135.00 < BILL_AMT6 <= 49264.25"
+    },
+    {
+      "feature": "PAY_AMT1",
+      "value": 5000.0,
+      "shap": -0.01522,
+      "lime": 0.00465,
+      "lime_condition": "2100.00 < PAY_AMT1 <= 5009.00"
+    },
+    {
+      "feature": "PAY_AMT2",
+      "value": 100000.0,
+      "shap": -0.03867,
+      "lime": -0.05501,
+      "lime_condition": "PAY_AMT2 > 5000.00"
+    },
+    {
+      "feature": "PAY_AMT3",
+      "value": 7000.0,
+      "shap": -0.00817,
+      "lime": -0.00999,
+      "lime_condition": "PAY_AMT3 > 4503.00"
+    },
+    {
+      "feature": "PAY_AMT4",
+      "value": 10000.0,
+      "shap": -0.00633,
+      "lime": -0.0068,
+      "lime_condition": "PAY_AMT4 > 4038.50"
+    },
+    {
+      "feature": "PAY_AMT5",
+      "value": 5000.0,
+      "shap": -0.00431,
+      "lime": -0.0122,
+      "lime_condition": "PAY_AMT5 > 4009.25"
+    },
+    {
+      "feature": "PAY_AMT6",
+      "value": 5000.0,
+      "shap": -0.0023,
+      "lime": -0.01566,
+      "lime_condition": "PAY_AMT6 > 4000.00"
+    }
+  ],
+  "investigation": {
+    "p_default": 0.041077665984630585,
+    "distance_to_threshold": 0.2489,
+    "lime_surrogate_gap": 0.037329371453225235,
+    "unusual_feature_values": [
+      "PAY_AMT2=100,000 (outside train 1\u201399th pct)"
+    ],
+    "correlated_groups_in_top3": [
+      "PAY_",
+      "PAY_AMT"
+    ]
+  }
+}
